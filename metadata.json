@@ -1,0 +1,6 @@
+{
+  "name": "Sard Studio",
+  "description": "Scientific documentary voiceover studio calibrated for authentic Cairo Egyptian Arabic narration, exact break timing, and Gemini speech synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
